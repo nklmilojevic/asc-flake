@@ -1,21 +1,21 @@
 {
-  "version": "7.13.0",
+  "version": "7.13.1",
   "platforms": {
     "x86_64-linux": {
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.13.0/asc_7.13.0_linux_amd64",
-      "hash": "sha256-byF1ACV/o7pCHD9/NJXnR4bqb6G6o40pz5hXX6omM4Y="
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.13.1/asc_7.13.1_linux_amd64",
+      "hash": "sha256-JowhPWPDWH80yWdI+Ik90dFMButmYerEhfzNi4aMtgk="
     },
     "aarch64-linux": {
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.13.0/asc_7.13.0_linux_arm64",
-      "hash": "sha256-AV2l0wSyEJ4WtWIU+uKP7OGc9lMYmg549lD6XarHYVI="
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.13.1/asc_7.13.1_linux_arm64",
+      "hash": "sha256-KrzbR6CDo7O06uR2A43b8i6ykz3jzUxFEd2w+5IJJe8="
     },
     "x86_64-darwin": {
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.13.0/asc_7.13.0_macOS_amd64",
-      "hash": "sha256-sRPvzxXCbvhOj4R+6FkPiXOoRzJzTGnmafacEuSQ848="
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.13.1/asc_7.13.1_macOS_amd64",
+      "hash": "sha256-uTWOx/cQnLICV0grpiqe1xJ+liQQDu5zcJTF//2bF+E="
     },
     "aarch64-darwin": {
-      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.13.0/asc_7.13.0_macOS_arm64",
-      "hash": "sha256-62Vd/Mdd62r+R/I7/XwR5NPmnGhpaRppldesE8FgOgg="
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.13.1/asc_7.13.1_macOS_arm64",
+      "hash": "sha256-RBbm+5z8Lfv0xVKLJZuxPhgrzUH+rkO0qiYSF8q5vsM="
     }
   }
 }
